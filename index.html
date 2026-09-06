@@ -3,182 +3,282 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Homepage - Qi, Runyu</title>
+    <meta name="description" content="Runyu Qi is a Biomedical Engineering PhD student at UT Southwestern working across computational biology, molecular simulation, biomaterials, and nanoparticle delivery.">
+    <meta name="theme-color" content="#00355D">
+    <meta property="og:title" content="Runyu Qi | Biomedical Engineering PhD Student">
+    <meta property="og:description" content="Biomedical Engineering PhD student working across computational biology, molecular simulation, biomaterials, and nanoparticle delivery.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://me.sam7.xyz/">
+    <link rel="canonical" href="https://me.sam7.xyz/">
+    <link rel="icon" href="images/icons/favicon.svg" type="image/svg+xml">
+    <title>Runyu Qi | Biomedical Engineering PhD Student</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <nav>
-        <div class="logo">Qi, Runyu (Sam7)</div>
-        <div class="nav-links">
-            <a href="#about">About</a>
-            <a href="#education">Education</a>
-            <a href="#research">Research</a>
-            <a href="#activities">Activities</a>
-            <a href="#contact">Contact</a>
+    <header class="site-header">
+        <nav class="site-nav page-shell" aria-label="Primary navigation">
+            <a class="brand" href="#about" aria-label="Runyu Qi, home">
+                <span class="brand-copy">
+                    <strong>Runyu Qi</strong>
+                    <small>Biomedical Engineering</small>
+                </span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open navigation">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+
+            <div class="nav-links" id="nav-menu">
+                <a href="#about">About</a>
+                <a href="#research">Research</a>
+                <a href="#background">Education</a>
+                <a href="#service">Service</a>
+                <a href="files/RQ_CV_2026.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" id="about" aria-labelledby="hero-title">
+            <div class="page-shell hero-layout">
+                <div class="hero-copy">
+                    <p class="eyebrow">Foodie • STEM Student • Truth Seeker</p>
+                    <h1 id="hero-title">Hi, I'm Runyu Qi.</h1>
+                    <p class="hero-role">I am a PhD student in Biomedical Engineering with a passion for various sciences and trans-/inter-disciplinary research.</p>
+                    <p class="hero-lede">My research combines computational and experimental methods across multi-omics, molecular simulation, biomaterials, and nanoparticle-based delivery.</p>
+
+                    <div class="hero-actions">
+                        <a class="button button--accent" href="#research">Research experience <span aria-hidden="true">↓</span></a>
+                        <a class="button button--ghost" href="files/RQ_CV_2026.pdf" target="_blank" rel="noopener">Curriculum vitae <span class="button-note">PDF · 2 pages</span></a>
+                    </div>
+
+                </div>
+
+                <figure class="hero-figure">
+                    <div class="hero-image-wrap">
+                        <img src="images/figures/heatmap.png" width="1366" height="2294" fetchpriority="high" alt="Heatmap comparing genomic signal patterns across experimental conditions">
+                    </div>
+                    <figcaption>
+                        <span>Genomic signal heatmap</span>
+                        <strong>Comparison across experimental conditions.</strong>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="research-section section-space" id="research" aria-labelledby="research-title">
+            <div class="page-shell">
+                <header class="section-heading">
+                    <div>
+                        <p class="section-kicker">Selected research</p>
+                        <h2 id="research-title">Research experience</h2>
+                    </div>
+                    <p>Projects in bioinformatics, molecular dynamics, biomaterials, and chemical sensing.</p>
+                </header>
+
+                <div class="research-grid">
+                    <article class="research-card research-card--featured affiliation affiliation--mdanderson">
+                        <div class="research-visual research-visual--heatmap">
+                            <img src="images/figures/heatmap.png" width="1366" height="2294" loading="lazy" decoding="async" alt="Heatmap used to compare retrotransposon-associated genomic signals">
+                        </div>
+                        <div class="research-copy">
+                            <p class="card-overline">Multi-omics · Experimental biology</p>
+                            <h3>Computational and experimental analysis of retrotransposons</h3>
+                            <p class="research-meta">Advisor: Dr. Yejing Ge · MD Anderson Cancer Center · Jul–Dec 2024</p>
+                            <p class="research-summary">Built and optimized RNA-seq, ChIP-seq, and ATAC-seq workflows to investigate retrotransposon function, comparing computational findings with laboratory data.</p>
+                            <ul class="chip-list" aria-label="Methods used">
+                                <li>RNA-seq</li>
+                                <li>ChIP-seq</li>
+                                <li>ATAC-seq</li>
+                                <li>HPC workflows</li>
+                                <li>qPCR</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="research-card research-card--text affiliation affiliation--uiuc">
+                        <div class="research-copy">
+                            <p class="card-overline">Deep learning · Molecular dynamics</p>
+                            <h3>Deep learning and molecular dynamics for GPCR pathway analysis</h3>
+                            <p class="research-meta">Advisor: Dr. Diwakar Shukla · UIUC · Jan 2024–present</p>
+                            <p class="research-summary">Adapted Neural Relational Inference for larger molecular systems and trained the model on GPU clusters alongside Smoothened GPCR simulations.</p>
+                            <ul class="chip-list" aria-label="Methods used">
+                                <li>NRI-MD</li>
+                                <li>GPU computing</li>
+                                <li>MD simulation</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="research-card research-card--text affiliation affiliation--uiuc">
+                        <div class="research-copy">
+                            <p class="card-overline">Biomaterials · Drug delivery</p>
+                            <h3>Metabolic glycan engineering and mRNA delivery</h3>
+                            <p class="research-meta">Advisor: Dr. Hua Wang · UIUC · Sep 2023–present</p>
+                            <p class="research-summary">Engineered metabolic labeling in human mesenchymal stem cells and synthesized ionizable polypeptide nanoparticles for mRNA delivery.</p>
+                            <ul class="chip-list" aria-label="Methods used">
+                                <li>Nanoparticles</li>
+                                <li>¹H NMR</li>
+                                <li>Hydrogels</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="research-card affiliation affiliation--tsinghua">
+                        <div class="research-visual research-visual--sers">
+                            <img src="images/figures/AgNP@Au.png" width="1665" height="687" loading="lazy" decoding="async" alt="Schematic of a gold-silver composite SERS sensing surface">
+                        </div>
+                        <div class="research-copy">
+                            <p class="card-overline">Nanomaterials · Chemical sensing</p>
+                            <h3>Trace detection with SERS and electrochemistry</h3>
+                            <p class="research-meta">Advisor: Dr. Yunhan Ling · Tsinghua University · Jan–Jun 2023</p>
+                            <p class="research-summary">Developed gold and gold-silver SERS substrates with surface modification and molecular imprinting, achieving TNT detection at 10<sup>−6</sup> M and quantitative detection of methylene blue and perchlorate.</p>
+                            <ul class="chip-list" aria-label="Methods used">
+                                <li>SERS</li>
+                                <li>SEM</li>
+                                <li>Electrochemistry</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="methods-section section-space" aria-labelledby="methods-title">
+            <div class="page-shell">
+                <header class="methods-heading">
+                    <p class="section-kicker section-kicker--light">Selected methods</p>
+                    <h2 id="methods-title">Methods and techniques</h2>
+                </header>
+                <div class="methods-grid">
+                    <article>
+                        <h3>Computational</h3>
+                        <p>RNA-seq · ChIP-seq · ATAC-seq · HPC workflows · deep learning · molecular dynamics</p>
+                    </article>
+                    <article>
+                        <h3>Experimental</h3>
+                        <p>Cell culture · RNA extraction · qPCR · nanoparticle synthesis · hydrogel fabrication</p>
+                    </article>
+                    <article>
+                        <h3>Characterization</h3>
+                        <p>¹H NMR · scanning electron microscopy · electrochemistry · Raman spectroscopy</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="earlier-work section-space" aria-labelledby="earlier-title">
+            <div class="page-shell">
+                <header class="section-heading section-heading--compact">
+                    <div>
+                        <p class="section-kicker">Project archive</p>
+                        <h2 id="earlier-title">Additional projects</h2>
+                    </div>
+                    <p>Selected projects spanning additive manufacturing, simulation, soft electronics, and optical materials.</p>
+                </header>
+
+                <div class="project-grid">
+                    <article class="project-card">
+                        <div class="project-image"><img src="images/figures/teeth.jpg" width="474" height="434" loading="lazy" decoding="async" alt="3D-printed dental resin model held in a hand"></div>
+                        <div class="project-copy"><span>Biomaterials · 3D printing</span><h3>Nano-ZrO<sub>2</sub> reinforced dental resin</h3><p>Developed a nano-ZrO<sub>2</sub>-reinforced PMMA resin for stereolithography additive manufacturing.</p></div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-image project-image--contain"><img src="images/figures/fem.png" width="1198" height="599" loading="lazy" decoding="async" alt="Finite-element simulation outputs for autoclave processing"></div>
+                        <div class="project-copy"><span>Simulation · Automation</span><h3>Autoclave modeling and scripting</h3><p>Modeled autoclave processing with CFD and developed automated modeling scripts.</p></div>
+                    </article>
+                    <a class="project-card project-card--link" href="files/PDMS_based_Electronic_Skin_and_Self_healing_Property.pdf" target="_blank" rel="noopener" aria-label="View the PDMS-based electronic skin poster PDF">
+                        <div class="project-image project-image--contain"><img src="images/figures/poster.png" width="756" height="465" loading="lazy" decoding="async" alt="Academic poster about PDMS-based electronic skin"></div>
+                        <div class="project-copy"><span>Review · Soft electronics</span><h3>PDMS-based electronic skin</h3><p>Reviewed self-healing mechanisms in PDMS-based electronic skins.</p><small>View poster <span aria-hidden="true">↗</span></small></div>
+                    </a>
+                    <article class="project-card">
+                        <div class="project-image project-image--contain"><img src="images/figures/srt.png" width="904" height="369" loading="lazy" decoding="async" alt="Optical spectra and metallic-glass light-filter samples"></div>
+                        <div class="project-copy"><span>Optics · Materials</span><h3>Metallic-glass visible-light filters</h3><p>Developed full-spectrum visible-light filters using metallic glass.</p></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="background-section section-space" id="background" aria-labelledby="background-title">
+            <div class="page-shell">
+                <header class="section-heading">
+                    <div>
+                        <p class="section-kicker">Background</p>
+                        <h2 id="background-title">Education</h2>
+                    </div>
+                    <p>Biomedical engineering builds on my training in materials science and computational science and engineering.</p>
+                </header>
+
+                <div class="background-grid">
+                    <div class="education-panel">
+                        <h3>Education</h3>
+                        <ol class="timeline">
+                            <li class="education education--utsw">
+                                <span class="timeline-dot" aria-hidden="true"></span>
+                                <span class="timeline-date">Aug 2025 – Present</span>
+                                <h4>PhD, Biomedical Engineering</h4>
+                                <p>UT Southwestern Medical Center</p>
+                                <small>Dallas, Texas</small>
+                            </li>
+                            <li class="education education--uiuc">
+                                <span class="timeline-dot" aria-hidden="true"></span>
+                                <span class="timeline-date">Aug 2023 – Dec 2024</span>
+                                <h4>MS, Materials Science &amp; Engineering</h4>
+                                <p>University of Illinois Urbana-Champaign</p>
+                                <small>Urbana, Illinois · Computational Science &amp; Engineering concentration</small>
+                            </li>
+                            <li class="education education--tsinghua">
+                                <span class="timeline-dot" aria-hidden="true"></span>
+                                <span class="timeline-date">Sep 2019 – Jun 2023</span>
+                                <h4>BE, Materials Science &amp; Engineering</h4>
+                                <p>Tsinghua University</p>
+                                <small>Beijing, China</small>
+                            </li>
+                        </ol>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="service-section section-space" id="service" aria-labelledby="service-title">
+            <div class="page-shell service-layout">
+                <header class="service-intro">
+                    <p class="section-kicker">Activities</p>
+                    <h2 id="service-title">Service &amp; leadership</h2>
+                    <p>Selected leadership and service beyond the laboratory.</p>
+                </header>
+                <div class="service-list">
+                    <article class="service-item service-item--tsinghua"><span class="service-year">Sep 2022 – Jun 2023</span><div><h3>Future Sci-tech Interests Club</h3><p>President · Tsinghua University</p></div></article>
+                    <article class="service-item service-item--tsinghua"><span class="service-year">Feb – Mar 2022</span><div><h3>Beijing Olympic and Paralympic Winter Games</h3><p>Event Services Volunteer</p></div></article>
+                    <article class="service-item service-item--uiuc"><span class="service-year">Apr 2024</span><div><h3>Tau Beta Pi · Illinois Alpha</h3><p>Member</p></div></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact" aria-labelledby="contact-title">
+            <div class="page-shell contact-panel">
+                <p class="section-kicker section-kicker--light">Contact</p>
+                <h2 id="contact-title">Contact</h2>
+                <p>For research-related inquiries or potential collaborations:</p>
+                <div class="contact-actions">
+                    <a class="button button--accent" href="mailto:Runyu.Qi@UTSouthwestern.edu">Runyu.Qi@UTSouthwestern.edu</a>
+                    <a class="text-link text-link--light" href="https://github.com/samseven777" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                    <a class="text-link text-link--light" href="files/RQ_CV_2026.pdf" target="_blank" rel="noopener">Curriculum vitae <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="page-shell footer-layout">
+            <p>© <span id="current-year">2026</span> Runyu Qi</p>
+            <a href="mailto:qiryse7en@gmail.com">Personal email</a>
         </div>
-    </nav>
-
-    <section class="hero" id="about">
-        <div class="hero-content">
-            <span class="tagline">Foodie • STEM Student • Truth Seeker</span>
-            <h1>Hi, I'm Runyu Qi.</h1>
-            <p>I am a PhD student in Biomedical Engineering with a passion for various sciences and trans-/inter-disciplinary research.</p>
-            <a href="files/RQ_CV_2026.pdf" class="btn" download>Download CV</a>
-        </div>
-    </section>
-
-    <section id="education" style="background-color: var(--bg-light);">
-        <h2 class="section-title">Education</h2>
-        <div class="education-grid">
-            <div class="edu-card" style="border-left-color: #004c97">
-                <span class="school">UT Southwestern Medical Center</span>
-                <h3>PhD, Biomedical Engineering</h3>
-                <p class="year">2025 - Present</p>
-                <p>Dallas, Texas</p>
-            </div>
-            <div class="edu-card" style="border-left-color: var(--accent);">
-                <span class="school">Univ. of Illinois Urbana-Champaign</span>
-                <h3>MS, Materials Science & Engineering</h3>
-                <p class="year">2023 - 2024</p>
-                <p>Urbana, Illinois</p>
-            </div>
-            <div class="edu-card" style="border-left-color: #660874;">
-                <span class="school">Tsinghua University</span>
-                <h3>BE, Materials Science & Engineering</h3>
-                <p class="year">2019 - 2023</p>
-                <p>Beijing, China</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="research">
-        <h2 class="section-title">Research Highlights</h2>
-        <div class="research-grid">
-            
-            <div class="research-card">
-                <div class="card-image">
-                    <img src="images/figures/heatmap.png" alt="Bioinformatics Heatmap">
-                </div>
-                <div class="card-content">
-                    <span class="tag">Bioinformatics</span>
-                    <h4>Analysis of Transposonable Elements</h4>
-                    <p>RNA-seq counts, differential analysis, and Heatmap visualization of ChIP-seq data.</p>
-                </div>
-            </div>
-
-            <div class="research-card">
-                <div class="card-image">
-                    <img src="images/figures/AgNP@Au.png" alt="Nano Au-Ag composite">
-                </div>
-                <div class="card-content">
-                    <span class="tag">Electrochemistry</span>
-                    <span class="tag">SERS</span>
-                    <h4>Detection of Perchlorate & TNT</h4>
-                    <p>Utilizing Surface-Enhanced Raman Spectroscopy and electrochemical techniques with molecular imprinting.</p>
-                </div>
-            </div>
-
-            <div class="research-card">
-                <div class="card-image">
-                    <img src="images/figures/teeth.jpg" alt="3D Printed Teeth">
-                </div>
-                <div class="card-content">
-                    <span class="tag">Biomaterials</span>
-                    <span class="tag">3D Printing</span>
-                    <h4>Nano ZrO<sub>2</sub> Reinforced Dental Resin</h4>
-                    <p>Development of PMMA-based resin for Stereolithography Additive Manufacturing.</p>
-                </div>
-            </div>
-
-            <div class="research-card">
-                <div class="card-image">
-                    <img src="images/figures/fem.png" alt="CFD Simulation">
-                </div>
-                <div class="card-content">
-                    <span class="tag">Simulation</span>
-                    <span class="tag">FEM</span>
-                    <h4>Autoclave Simulation & Scripting</h4>
-                    <p>CFD simulation of autoclave processing and development of automated modeling scripts.</p>
-                </div>
-            </div>
-
-            <div class="research-card">
-                <div class="card-image">
-                    <img src="images/figures/poster.png" alt="PDMS Poster">
-                </div>
-                <div class="card-content">
-                    <span class="tag">Review</span>
-                    <span class="tag">Electronic Skin</span>
-                    <h4>PDMS-based Electronic Skin</h4>
-                    <p>A review on self-healing properties in Polydimethylsiloxane-based electronic skins.</p>
-                    <a href="files/PDMS_based_Electronic_Skin_and_Self_healing_Property.pdf" style="color:var(--primary); font-size:0.85rem;">View Poster &rarr;</a>
-                </div>
-            </div>
-
-            <div class="research-card">
-                <div class="card-image">
-                    <img src="images/figures/srt.png" alt="Metallic Glass">
-                </div>
-                <div class="card-content">
-                    <span class="tag">Optics</span>
-                    <span class="tag">Materials</span>
-                    <h4>Metallic Glass Light Filter</h4>
-                    <p>Development of full-spectrum visible-light filters using metallic glass.</p>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <section id="activities" style="background-color: var(--bg-light);">
-        <h2 class="section-title">Leadership & Service</h2>
-        <div class="activities-container">
-            <div class="activity-item">
-                <img src="images/icons/Olympic.webp" class="activity-icon" alt="Olympics">
-                <h4>Beijing 2022 Winter Olympics</h4>
-                <p>Event Services Volunteer<br><small>Feb 2022 - Mar 2022</small></p>
-            </div>
-            <div class="activity-item">
-                <img src="images/icons/feiyue.png" class="activity-icon" alt="Feiyue">
-                <h4><a href="https://feiyue.online">feiyue.online</a></h4>
-                <p>Project Leader (GitHub)<br><small>Apr 2023 - May 2024</small></p>
-            </div>
-            <div class="activity-item">
-                <img src="images/icons/sns.jpeg" class="activity-icon" alt="SNS">
-                <h4>THU Student Network Service</h4>
-                <p>Team Captain<br><small>Mar 2021 - Jun 2023</small></p>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="contact-section">
-        <h2>Get In Touch</h2>
-        <p>Feel free to reach out for collaborations or inquiries.</p>
-        <div class="contact-links">
-            <a href="mailto:Runyu.Qi@UTSouthwestern.edu">Runyu.Qi@UTSouthwestern.edu</a>
-            <a href="mailto:qiryse7en@gmail.com">qiryse7en@gmail.com</a>
-            <a href="https://github.com/samseven777" target="_blank">GitHub Profile</a>
-        </div>
-    </section>
-
-    <footer>
-        <p>Copyright &copy; 2025 Qi, Runyu. All Rights Reserved.</p>
-        <p style="margin-top: 5px; font-size: 0.8rem; opacity: 0.7;">
-            Based on <a href="https://github.com/SamSeven777/homepage" style="color: #fff; text-decoration: underline;">GitHub Project</a>
-        </p>
     </footer>
-
-    <script>
-        // Smooth scrolling
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
-            });
-        });
-    </script>
 </body>
 </html>
