@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Runyu Qi is a Biomedical Engineering PhD student at UT Southwestern working across computational biology, molecular simulation, biomaterials, and nanoparticle delivery.">
+    <meta name="description" content="Runyu Qi is a Biomedical Engineering PhD student at UT Southwestern studying immune cells and building software for research.">
     <meta name="theme-color" content="#00355D">
     <meta property="og:title" content="Runyu Qi | Biomedical Engineering PhD Student">
-    <meta property="og:description" content="Biomedical Engineering PhD student working across computational biology, molecular simulation, biomaterials, and nanoparticle delivery.">
+    <meta property="og:description" content="Biomedical Engineering PhD student studying immune cells and building software for research.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://me.sam7.xyz/">
     <link rel="canonical" href="https://me.sam7.xyz/">
@@ -35,6 +35,7 @@
             <div class="nav-links" id="nav-menu">
                 <a href="#about">About</a>
                 <a href="#research">Research</a>
+                <a href="#engineering">Vibe projects</a>
                 <a href="#background">Education</a>
                 <a href="#service">Service</a>
                 <a href="files/RQ_CV_2026.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a>
@@ -45,29 +46,18 @@
 
     <main id="main-content">
         <section class="hero" id="about" aria-labelledby="hero-title">
-            <div class="page-shell hero-layout">
+            <div class="page-shell hero-layout hero-layout--text">
                 <div class="hero-copy">
-                    <p class="eyebrow">Foodie • STEM Student • Truth Seeker</p>
                     <h1 id="hero-title">Hi, I'm Runyu Qi.</h1>
-                    <p class="hero-role">I am a PhD student in Biomedical Engineering with a passion for various sciences and trans-/inter-disciplinary research.</p>
-                    <p class="hero-lede">My research combines computational and experimental methods across multi-omics, molecular simulation, biomaterials, and nanoparticle-based delivery.</p>
+                    <p class="hero-role">I’m a biomedical engineering PhD student at UT Southwestern.</p>
+                    <p class="hero-lede">I’ve worked at the bench and in the terminal. I enjoy talking through a research question with scientists and working with engineers to build something that helps answer it. I’d like to be the person who connects those two conversations.</p>
 
                     <div class="hero-actions">
-                        <a class="button button--accent" href="#research">Research experience <span aria-hidden="true">↓</span></a>
+                        <a class="button button--accent" href="#research">Recent research <span aria-hidden="true">↓</span></a>
                         <a class="button button--ghost" href="files/RQ_CV_2026.pdf" target="_blank" rel="noopener">Curriculum vitae <span class="button-note">PDF · 2 pages</span></a>
                     </div>
 
                 </div>
-
-                <figure class="hero-figure">
-                    <div class="hero-image-wrap">
-                        <img src="images/figures/heatmap.png" width="1366" height="2294" fetchpriority="high" alt="Heatmap comparing genomic signal patterns across experimental conditions">
-                    </div>
-                    <figcaption>
-                        <span>Genomic signal heatmap</span>
-                        <strong>Comparison across experimental conditions.</strong>
-                    </figcaption>
-                </figure>
             </div>
         </section>
 
@@ -75,43 +65,62 @@
             <div class="page-shell">
                 <header class="section-heading">
                     <div>
-                        <p class="section-kicker">Selected research</p>
-                        <h2 id="research-title">Research experience</h2>
+                        <h2 id="research-title">Recent research</h2>
                     </div>
-                    <p>Projects in bioinformatics, molecular dynamics, biomaterials, and chemical sensing.</p>
                 </header>
 
                 <div class="research-grid">
-                    <article class="research-card research-card--featured affiliation affiliation--mdanderson">
-                        <div class="research-visual research-visual--heatmap">
-                            <img src="images/figures/heatmap.png" width="1366" height="2294" loading="lazy" decoding="async" alt="Heatmap used to compare retrotransposon-associated genomic signals">
-                        </div>
+                    <article class="research-card research-card--text">
                         <div class="research-copy">
-                            <p class="card-overline">Multi-omics · Experimental biology</p>
-                            <h3>Computational and experimental analysis of retrotransposons</h3>
-                            <p class="research-meta">Advisor: Dr. Yejing Ge · MD Anderson Cancer Center · Jul–Dec 2024</p>
-                            <p class="research-summary">Built and optimized RNA-seq, ChIP-seq, and ATAC-seq workflows to investigate retrotransposon function, comparing computational findings with laboratory data.</p>
+                            <p class="card-overline">Research software · Scientific review</p>
+                            <h3>Hermes Auto Lab</h3>
+                            <p class="research-summary">I built Hermes and Lily’s searchable literature library. Lily traces claims to sources, Coco runs workflows, Dada analyzes results, and Ram tracks decisions. I choose what to test next.</p>
                             <ul class="chip-list" aria-label="Methods used">
-                                <li>RNA-seq</li>
-                                <li>ChIP-seq</li>
-                                <li>ATAC-seq</li>
-                                <li>HPC workflows</li>
-                                <li>qPCR</li>
+                                <li>Agent workflows</li>
+                                <li>Scientific review</li>
+                                <li>Literature evidence · Lily</li>
+                            </ul>
+                            <p class="software-links"><a href="https://github.com/SamSeven777/hermes-auto-lab">View Hermes on GitHub</a></p>
+                        </div>
+                    </article>
+
+                    <article class="research-card research-card--text">
+                        <div class="research-copy">
+                            <p class="card-overline">Spatial omics · Cell annotation</p>
+                            <h3 id="spatial-multiome">Spatial Multiome &amp; snMultiome</h3>
+                            <p class="research-summary">I map cell types in Xenium tissue sections and analyze paired RNA and chromatin accessibility in single nuclei.</p>
+                            <ul class="chip-list" aria-label="Methods used">
+                                <li>Xenium</li>
+                                <li>snRNA-seq + snATAC-seq</li>
+                                <li>Spatial QC</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <header class="section-heading research-history-heading">
+                    <h2 id="earlier-research">Earlier research</h2>
+                </header>
+                <div class="research-grid">
+                    <article class="research-card research-card--text">
+                        <div class="research-copy">
+                            <p class="card-overline">Cancer multi-omics · Immunopeptidomics</p>
+                            <h3>HCC neoantigen screening workflow</h3>
+                            <p class="research-summary">I built a Nextflow workflow for public liver cancer RNA-seq and Ribo-seq data, including variant calling and HLA typing on BioHPC. I used FragPipe on a Windows workstation for the peptide mass spectrometry analysis.</p>
+                            <ul class="chip-list" aria-label="Methods used">
+                                <li>Nextflow</li>
+                                <li>Ribo-seq</li>
+                                <li>FragPipe</li>
                             </ul>
                         </div>
                     </article>
 
-                    <article class="research-card research-card--text affiliation affiliation--uiuc">
+                    <article class="research-card research-card--text affiliation affiliation--mdanderson">
                         <div class="research-copy">
-                            <p class="card-overline">Deep learning · Molecular dynamics</p>
-                            <h3>Deep learning and molecular dynamics for GPCR pathway analysis</h3>
-                            <p class="research-meta">Advisor: Dr. Diwakar Shukla · UIUC · Jan 2024–present</p>
-                            <p class="research-summary">Adapted Neural Relational Inference for larger molecular systems and trained the model on GPU clusters alongside Smoothened GPCR simulations.</p>
-                            <ul class="chip-list" aria-label="Methods used">
-                                <li>NRI-MD</li>
-                                <li>GPU computing</li>
-                                <li>MD simulation</li>
-                            </ul>
+                            <p class="card-overline">Multi-omics · Experimental biology</p>
+                            <h3>Retrotransposon research</h3>
+                            <p class="research-meta">Advisor: Dr. Yejing Ge · MD Anderson Cancer Center · Jul–Dec 2024</p>
+                            <p class="research-summary">I cultured cells, extracted RNA, and ran qPCR. I also built RNA-seq, ChIP-seq, and ATAC-seq workflows and compared their results with the bench measurements.</p>
                         </div>
                     </article>
 
@@ -119,8 +128,8 @@
                         <div class="research-copy">
                             <p class="card-overline">Biomaterials · Drug delivery</p>
                             <h3>Metabolic glycan engineering and mRNA delivery</h3>
-                            <p class="research-meta">Advisor: Dr. Hua Wang · UIUC · Sep 2023–present</p>
-                            <p class="research-summary">Engineered metabolic labeling in human mesenchymal stem cells and synthesized ionizable polypeptide nanoparticles for mRNA delivery.</p>
+                            <p class="research-meta">Advisor: Dr. Hua Wang · UIUC</p>
+                            <p class="research-summary">I labeled human mesenchymal stem cells with azido-sugars and synthesized ionizable polypeptide nanoparticles for mRNA delivery. I also made porous alginate hydrogels for dendritic-cell recruitment.</p>
                             <ul class="chip-list" aria-label="Methods used">
                                 <li>Nanoparticles</li>
                                 <li>¹H NMR</li>
@@ -129,7 +138,21 @@
                         </div>
                     </article>
 
-                    <article class="research-card affiliation affiliation--tsinghua">
+                    <article class="research-card research-card--text affiliation affiliation--uiuc">
+                        <div class="research-copy">
+                            <p class="card-overline">Deep learning · Molecular dynamics</p>
+                            <h3>Deep learning and molecular dynamics for GPCR pathway analysis</h3>
+                            <p class="research-meta">Advisor: Dr. Diwakar Shukla · UIUC</p>
+                            <p class="research-summary">I adapted <a href="https://github.com/SamSeven777/ML-Dynamics">Neural Relational Inference</a> for larger molecular systems and trained the model on a GPU cluster while studying the Smoothened receptor with molecular dynamics simulations.</p>
+                            <ul class="chip-list" aria-label="Methods used">
+                                <li>NRI-MD</li>
+                                <li>GPU computing</li>
+                                <li>MD simulation</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="research-card research-card--illustrated affiliation affiliation--tsinghua">
                         <div class="research-visual research-visual--sers">
                             <img src="images/figures/AgNP@Au.png" width="1665" height="687" loading="lazy" decoding="async" alt="Schematic of a gold-silver composite SERS sensing surface">
                         </div>
@@ -157,16 +180,46 @@
                 </header>
                 <div class="methods-grid">
                     <article>
-                        <h3>Computational</h3>
-                        <p>RNA-seq · ChIP-seq · ATAC-seq · HPC workflows · deep learning · molecular dynamics</p>
+                        <h3>Wet lab</h3>
+                        <p>Cell culture · RNA extraction · qPCR · nanoparticle synthesis · hydrogel fabrication · ¹H NMR</p>
                     </article>
                     <article>
-                        <h3>Experimental</h3>
-                        <p>Cell culture · RNA extraction · qPCR · nanoparticle synthesis · hydrogel fabrication</p>
+                        <h3>Dry lab</h3>
+                        <p>RNA-seq · ChIP-seq · ATAC-seq · spatial transcriptomics · molecular dynamics · deep learning</p>
                     </article>
                     <article>
-                        <h3>Characterization</h3>
-                        <p>¹H NMR · scanning electron microscopy · electrochemistry · Raman spectroscopy</p>
+                        <h3>Engineering</h3>
+                        <p>Nextflow and Slurm · scientific software · native applications · hardware integration</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="earlier-work section-space" id="engineering" aria-labelledby="engineering-title">
+            <div class="page-shell">
+                <header class="section-heading section-heading--compact">
+                    <h2 id="engineering-title">Vibe projects</h2>
+                    <p>I use AI coding tools to build things I want on my own devices.</p>
+                </header>
+                <div class="software-grid">
+                    <article class="project-card project-copy">
+                        <span>Linux · Fingerprint hardware</span>
+                        <h3>FTE3600 for libfprint</h3>
+                        <p>A Linux driver that lets supported FocalTech SPI fingerprint readers enroll and recognize fingerprints through fprintd.</p>
+                        <div class="software-links">
+                            <a href="https://github.com/SamSeven777/libfprint-fte3600">Source code</a>
+                            <a href="https://github.com/SamSeven777/libfprint-fte3600/blob/main/docs/fte3600/install.md">Install guide</a>
+                        </div>
+                    </article>
+                    <article class="project-card project-copy">
+                        <span>Horizon OS · On-device speech</span>
+                        <h3>Quest Voice Board</h3>
+                        <p>Dictate in Chinese and English on a Meta Quest 3, even in the same sentence. Speech recognition runs on the headset.</p>
+                        <div class="software-links">
+                            <a href="https://github.com/SamSeven777/quest-voice-board">Source code</a>
+                            <a href="https://github.com/SamSeven777/quest-voice-board/releases/latest">Latest release</a>
+                        </div>
                     </article>
                 </div>
             </div>
@@ -179,7 +232,7 @@
                         <p class="section-kicker">Project archive</p>
                         <h2 id="earlier-title">Additional projects</h2>
                     </div>
-                    <p>Selected projects spanning additive manufacturing, simulation, soft electronics, and optical materials.</p>
+                    <p>Earlier work in additive manufacturing, simulation, soft electronics, and optical materials.</p>
                 </header>
 
                 <div class="project-grid">
